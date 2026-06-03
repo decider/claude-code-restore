@@ -1,0 +1,8 @@
+# runtime parse cache (rebuilt automatically; mtime-keyed)
+.scan-cache.json
+.scan-cache.json.tmp
+
+# macOS / Python noise
+.DS_Store
+__pycache__/
+*.pyc
